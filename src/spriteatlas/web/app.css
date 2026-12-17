@@ -16,7 +16,7 @@
 .checker{display:inline-block;line-height:0;background:conic-gradient(#3a3a45 25%, #23232b 0 50%, #3a3a45 0 75%, #23232b 0);background-size:20px 20px;position:relative}
 .checker img{display:block;max-width:none}
 .hit{position:absolute;border:1px solid transparent;cursor:pointer}
-.hit:hover,.hit.on{border-color:var(--accent);background:rgba(248,211,74,.14)}
+.hit:hover,.hit.on{border-color:var(--accent);background:rgba(255,255,255,.06)}
 .preview-caption{min-height:22px;color:var(--muted);font-size:13px;margin-top:10px;user-select:text}
 .page-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
 .page-tabs .btn.on{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
